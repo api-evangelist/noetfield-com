@@ -64,5 +64,118 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AgentNorth is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://noetfield.com/
+AgentNorth provides AI‑driven field service automation solutions, enabling enterprises to coordinate, monitor, and optimize on‑site operations through a unified API platform. The company offers real‑time device management, job scheduling, and analytics, helping customers reduce downtime and improve service efficiency. Their platform integrates with existing enterprise systems and supports secure, scalable deployments for a variety of industries.
+
+**Areas:** Company
+
+## AgentNorth on APIs.io
+
+Everything profiled for AgentNorth is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/noetfield-com/](https://apis.io/providers/noetfield-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (12)
+
+- [AgentNorth Careers API](https://apis.io/apis/noetfield-com/noetfield-com-careers-api/) — The Careers API from AgentNorth, for careers.
+- [AgentNorth Corporate.json API](https://apis.io/apis/noetfield-com/noetfield-com-corporate-json-api/) — The Corporate.json API from AgentNorth, for corporate.json.
+- [AgentNorth Engineering API](https://apis.io/apis/noetfield-com/noetfield-com-engineering-api/) — The Engineering API from AgentNorth, for engineering.
+- [AgentNorth Gate API](https://apis.io/apis/noetfield-com/noetfield-com-gate-api/) — The Gate API from AgentNorth, for gate.
+- [AgentNorth Institutional API](https://apis.io/apis/noetfield-com/noetfield-com-institutional-api/) — The Institutional API from AgentNorth, for institutional.
+- [AgentNorth Intake API](https://apis.io/apis/noetfield-com/noetfield-com-intake-api/) — The Intake API from AgentNorth, for intake.
+- [AgentNorth Noetfield Ai Factory Lanes.json API](https://apis.io/apis/noetfield-com/noetfield-com-noetfield-ai-factory-lanes-json-api/) — The Noetfield Ai Factory Lanes.json API from AgentNorth, for noetfield ai factory lanes.json.
+- [AgentNorth Partners API](https://apis.io/apis/noetfield-com/noetfield-com-partners-api/) — The Partners API from AgentNorth, for partners.
+- [AgentNorth Public API](https://apis.io/apis/noetfield-com/noetfield-com-public-api/) — The Public API from AgentNorth, for public.
+- [AgentNorth Solutions API](https://apis.io/apis/noetfield-com/noetfield-com-solutions-api/) — The Solutions API from AgentNorth, for solutions.
+- [AgentNorth Status API](https://apis.io/apis/noetfield-com/noetfield-com-status-api/) — The Status API from AgentNorth, for status.
+- [AgentNorth On Chain API](https://apis.io/apis/noetfield-com/noetfield-com-on-chain-api/) — The On Chain API from AgentNorth, for on chain.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AgentNorth Agentic Access](https://apis.io/agentic-access/noetfield-com/noetfield-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AgentNorth API Rules](https://apis.io/rules/noetfield-com/noetfield-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AgentNorth Domain Security](https://apis.io/security/noetfield-com/noetfield-com-domain-security/)
+- [AgentNorth Trust Center](https://apis.io/security/noetfield-com/noetfield-com-trust-center/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://noetfield.com/)
+- [Documentation](https://github.com/Noetfield-Systems/MCP/blob/main/docs/OFFICIAL-MCP-CONNECTIVITY.md)
+- [Terms of service](https://www.noetfield.com/terms/)
+- [Privacy policy](https://www.noetfield.com/privacy/)
+- [Status](https://www.noetfield.com/status/)
+
+## API Evangelist rating
+
+**Kin Score 43.3** — developing · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 40.3 |
+| Contract governance | 65.5 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 26.2 |
+| Access clarity | 34.0 |
+
+**Agent readiness 42.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/noetfield-com/](https://apis.io/providers/noetfield-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AgentNorth: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/noetfield-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
